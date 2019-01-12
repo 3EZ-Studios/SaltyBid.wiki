@@ -4,7 +4,7 @@
 ## Expected Participants
 Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly
 ## Actual Participants
-#Items
+# Items
 ## Teams
 Who wants to do what? People who all want to do certain things should be in a team together. What teams do we need? Some ideas:
 * Fighters
