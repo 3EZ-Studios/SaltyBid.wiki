@@ -5,12 +5,12 @@
 Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly
 ## Actual Participants
 Liam, Ryan, Dom, Steve, Harley, Kelly
-Late: Thomas, Eric
+Late: Thomas, Erik
 # Items
 ## Teams
 Who wants to do what? People who all want to do certain things should be in a team together. What teams do we need? Some ideas:
 * Fighters
-* * Dom, Kelly, Ryan, Eric
+* * Dom, Kelly, Ryan, Erik
 * Shop/Wager Implementation, UI/UX
 * * Liam, Steve
 * Art/Animation
