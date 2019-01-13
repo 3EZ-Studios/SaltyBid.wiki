@@ -26,9 +26,11 @@ What's a reasonable amount of work to put in for everyone? What do we want to do
 # Action Items
 ## Fighters
 List of interactions, what can characters do and how do they react
+
 Learn basic Unity Tools
 ## Top Level UI/UX
 Scene setup in Unity
+
 General Menu Research
 ## Art
 Focus on planning other stuff
