@@ -23,7 +23,7 @@ What's a reasonable amount of work to put in for everyone? What do we want to do
 ## Dom
 ## Steve
 ## Harley
-AR: Figure out how to make all noises with mouth
-AR: Must spend his own money
+* AR: Figure out how to make all noises with mouth
+* AR: Must spend his own money
 ## Thomas
 ## Kelly
