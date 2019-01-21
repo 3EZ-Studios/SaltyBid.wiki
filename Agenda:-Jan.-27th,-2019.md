@@ -1,0 +1,37 @@
+# Meeting Details
+## Time
+3:30pm MST
+## Expected Participants
+Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly
+## Actual Participants
+
+
+Late: 
+# Items
+## Last Week's Action Items
+### Fighters
+* Base Project Set up
+* Unity Tutorials
+* Interactions with Fighter in trial project (deal damage, health bar, etc.) 
+### Shop/Wager Implementation, UI/UX
+* List of Trinkets
+* List of Scenes and Flow between them
+### Art/Animation
+* Basic Spritesheet for playing around
+* Concept art
+### Sound
+* Something on Erhu which sounds decent (input into Unity??)
+## Fighters General Overview
+Who are the fighters? What do they look like? Fight like?
+## Fighter Development Timeline
+What do we do next? In what order? When do we expect multiple input moves, actions, reactions, etc. to be developed?
+## Open Discussion
+
+# Action Items
+## Fighters
+
+## Top Level UI/UX
+
+## Art
+
+## Sound
