@@ -5,4 +5,4 @@ Time: 2pm MST
 # Jan 27th,2019
 Time: 3:30pm MST
 
-Agenda
+[Agenda ](https://github.com/3EZ-Studios/SaltyBid/wiki/Agenda:-Jan.-27th,-2019)
