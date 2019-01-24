@@ -99,11 +99,11 @@ class ExtraMeter extends Trinket {
     private Modifier modifier = new MultModifier(1.2);
 
     override onEquip(player) {
-        player.ModifyMeter(modifier);
+        player.ModifyMaxMeter(modifier);
     }
 
     override onUnequip(player) {
-        player.UnmodifyMeter(modifier);
+        player.UnmodifyMaxMeter(modifier);
     }
 }
 ```
