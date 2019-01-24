@@ -32,7 +32,7 @@ The reasoning for making modifiers a distinct concept is to allow modifications 
 # Events
 (Note: Event may not be the best choice of word given the existence of C# events)
 
-When an event occurs, one of two things may happen. Either one of the handlers will cancel the event, or all of the handlers will allow the event to resolve.
+When an event occurs, one of two things may happen. Either one of the watchers will cancel the event, or all of the watchers will allow the event to resolve.
 
 An event is processed in two steps:
 1. Registration: All event watchers will be able to inspect the original event, and add a handler to be executed for the case where the event is cancelled, or the event resolves.
