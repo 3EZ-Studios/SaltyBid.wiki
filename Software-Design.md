@@ -162,5 +162,6 @@ class LazarusRags extends Trinket {
             }
             event.cancel();
         }
+    }
 }
 ```
