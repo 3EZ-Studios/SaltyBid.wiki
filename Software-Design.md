@@ -21,6 +21,7 @@ A move will be a simple data structure that describes a single move with the fol
 * Can be blocked
 * Can be parried
 * Frame data?
+* Direct access to animation triggers?
 
 Still need to deal with projectiles somehow.
 
