@@ -165,3 +165,7 @@ class LazarusRags extends Trinket {
     }
 }
 ```
+
+# Hitboxes/Hurtboxes
+
+More investigation is required into the implementation of hitboxes and hurtboxes. It seems like extending 2D collider components is not encouraged. It may be enough for us to create custom components with the `RequireComponent` annotation required a 2D collider. Then we can delegate collision detection, while maintaining hurt/hit logic in our custom component.
