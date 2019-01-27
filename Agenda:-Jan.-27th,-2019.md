@@ -40,12 +40,10 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
   * Bleed moves
   * Blocking applies chip damage to enemy
   * Attacking enemy steals their meter
-  *
 ## Open Discussion
 * Gambits
   * Put my trinkets back
   * Players switch characters
-  * 
 # Action Items
 ## Fighters
 - Dom to sync with fighters team regarding software sync and tasks
