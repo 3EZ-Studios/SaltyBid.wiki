@@ -31,6 +31,7 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
   * 
 * Doesn't Work
   * Fast projectile - Horrifying balance mess to give certain types of characters projectiles
+  * Slow projectile - Horrifying balance mess to give certain types of characters projectiles
 * Shelf 4
   * Convoluted mega super - Pretzel like
 ## Open Discussion
