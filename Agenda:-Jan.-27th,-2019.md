@@ -27,7 +27,9 @@ What do we do next? In what order? When do we expect multiple input moves, actio
 ## Discuss Preliminary Trinket List
 What works, what doesn't? What more do we want to see? Take some time talking about Shelf 4 Trinkets.
 * Works
-  * 
+  * Fast High attack added
+  * Stat modifications
+
 * Doesn't Work
   * Fast projectile - Horrifying balance mess to give certain types of characters projectiles
   * Slow projectile - Horrifying balance mess to give certain types of characters projectiles
@@ -35,6 +37,9 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
   * Convoluted mega super - Pretzel like
 * Other Ideas
   * Bleed moves
+  * Blocking applies chip damage to enemy
+  * Attacking enemy steals their meter
+  *
 ## Open Discussion
 
 # Action Items
