@@ -44,6 +44,7 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
 * Gambits
   * Put my trinkets back
   * Players switch characters
+  * Round is shorter, you lose timer scam
 # Action Items
 ## Fighters
 - Dom to sync with fighters team regarding software sync and tasks
