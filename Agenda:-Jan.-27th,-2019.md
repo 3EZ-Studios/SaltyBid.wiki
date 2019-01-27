@@ -27,11 +27,11 @@ Who are the fighters? What do they look like? Fight like?
 What do we do next? In what order? When do we expect multiple input moves, actions, reactions, etc. to be developed?
 ## Discuss Preliminary Trinket List
 What works, what doesn't? What more do we want to see? Take some time talking about Shelf 4 Trinkets.
-- Works
+* Works
 * * 
-- Doesn't Work
+* Doesn't Work
 * * 
-- Shelf 4
+* Shelf 4
 * * Convoluted mega super - Pretzel like
 ## Open Discussion
 
