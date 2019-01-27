@@ -52,10 +52,11 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
 - Input buffer starting - Kelly
 - Rebinding etc.
 ## Top Level UI/UX
-
 ## Art
 - Work on finalize some concepts
 - Available for quick placeholders
 - Everyone keep thinking about character designs
 ## Sound
 - Send ass clap recordings to Harley
+## Design
+* Discuss how gambits work, come up with preliminary list of gambits
