@@ -36,14 +36,16 @@ What works, what doesn't? What more do we want to see? Take some time talking ab
   * Slow projectile - Horrifying balance mess to give certain types of characters projectiles
 * Shelf 4
   * Convoluted mega super - Pretzel like
-  * Steal move/trinket from other player and put it back in the shop
 * Other Ideas
   * Bleed moves
   * Blocking applies chip damage to enemy
   * Attacking enemy steals their meter
   *
 ## Open Discussion
-
+* Gambits
+  * Put my trinkets back
+  * Players switch characters
+  * 
 # Action Items
 ## Fighters
 - Dom to sync with fighters team regarding software sync and tasks
