@@ -4,9 +4,8 @@
 ## Expected Participants
 Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly
 ## Actual Participants
-
-
-Late: 
+Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly
+Left Early: Liam 
 # Items
 ## Last Week's Action Items
 ### Fighters
