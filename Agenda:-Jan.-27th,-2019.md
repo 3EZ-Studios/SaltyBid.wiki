@@ -28,9 +28,9 @@ What do we do next? In what order? When do we expect multiple input moves, actio
 ## Discuss Preliminary Trinket List
 What works, what doesn't? What more do we want to see? Take some time talking about Shelf 4 Trinkets.
 * Works
-* * 
+  * 
 * Doesn't Work
-* * 
+  * Fast projectile - Horrifying balance mess to give certain types of characters projectiles
 * Shelf 4
   * Convoluted mega super - Pretzel like
 ## Open Discussion
