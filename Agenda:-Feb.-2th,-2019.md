@@ -6,6 +6,7 @@
 Liam, Ryan, Dom, Steve, Thomas, Kelly, Eric
 
 ## Actual Participants
+Liam, Ryan, Dom, Steve, Thomas, Kelly, Erik, Harley
 
 # Items
 ## Last Week's Action Items
@@ -22,7 +23,18 @@ Liam, Ryan, Dom, Steve, Thomas, Kelly, Eric
 
 ## Action Items
 ### Fighters
+* Continue work on last week's action items
+* * Input Buffer
+* * Hitbox Collision
+* * General Fighter Development
+* Working towards a fighter on a stage recieving inputs
 ### Top Level UI/UX
+* Starting to flesh out shop scene
 ### Art
+* Decide on preliminary moveset and begin working on start and end frames of moves
 ### Sound
+* More ass claps
+* Start making preliminary tracklist
 ### Design
+* Work on preliminary "METER" moveset
+* Make base list of 15 wagers (three tiers)
