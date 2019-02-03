@@ -3,7 +3,7 @@
 2:00pm MST
 
 ## Expected Participants
-Liam, Ryan, Dom, Steve, Harley, Thomas, Kelly, Eric
+Liam, Ryan, Dom, Steve, Thomas, Kelly, Eric
 
 ## Actual Participants
 
