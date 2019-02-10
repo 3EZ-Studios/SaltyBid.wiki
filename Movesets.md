@@ -25,7 +25,8 @@
 ##### Command Normals
 1. Forward, Down + HK = Slide
 2. ??? = Grapple 1
-3. Back, Forward + HK = Driving Kick
+3. Back, Forward + HK = Cartwheel Kick
+4. 
 ##### Normals
 1. Pop-up
 2. Backfist
