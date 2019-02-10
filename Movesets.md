@@ -3,6 +3,7 @@
 
 ### Zoning
 ##### Supers
+1. Gut punch, Stuns on block, pops up and does minimal damage.
 ##### Specials
 1. Different distances of FireBalls?
 2. Get-off-me-reee (push-back)
