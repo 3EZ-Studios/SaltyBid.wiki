@@ -20,14 +20,13 @@
 ### Footsies
 ##### Supers
 ##### Specials
-1. Strong Grapple
+1. Strong Anti-air Grapple
 2. Anti-spam, beats 1 projectile and act as a non-damaging counter, moves opponent out of position
 3. Teleport?
 ##### Command Normals
 1. Forward, Down + HK = Slide
 2. ??? = Grapple 1
-3. Back, Forward + HK = Cartwheel Kick
-4. 
+3. Back, Forward + HK = Cartwheel Kick 
 ##### Normals
 1. Pop-up
 2. Backfist
