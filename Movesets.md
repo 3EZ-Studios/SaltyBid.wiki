@@ -33,6 +33,7 @@
 ##### General Notes
 1. Specials should be mostly utility based.
 2. Their Jab should be a good way to measure distance.
+3. Super should confirmable from normal of command normal.
 
 ### Rush-Down
 ##### Supers
