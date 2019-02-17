@@ -21,7 +21,7 @@
 ##### Supers
 1. Gut punch, Instantly Guardbreaks, pops up and does minimal damage.
 ##### Specials
-1. **S|W:BDbUfJ**Strong Anti-air Grapple Gr hitbox
+1. **S|W:BDbUfJ** Strong Anti-air Grapple Gr hitbox
 2. **A:UDR** Stomp, instantly slam to the ground Hi hitbox
 3. **S|C:DDfFR** Slide (a la Belmont downtilt) Lo hitbox
 ##### Command Normals
