@@ -3,7 +3,7 @@
 
 ### Zoning
 ##### Supers
-1. Gut punch, Stuns on block, pops up and does minimal damage.
+
 ##### Specials
 1. Different distances of FireBalls?
 2. Get-off-me-reee (push-back)
@@ -17,23 +17,24 @@
 1. Should have slow walk backwards speed
 2. Should be good on the ground. Not great in the air.
 
-### Footsies
+### Footsies (Red)
 ##### Supers
+1. Gut punch, Instantly Guardbreaks, pops up and does minimal damage.
 ##### Specials
-1. Strong Anti-air Grapple
-2. Anti-spam, beats 1 projectile and act as a non-damaging counter, moves opponent out of position
-3. Teleport?
+1. **S|W:BDbUfJ**Strong Anti-air Grapple Gr hitbox
+2. **A:UDR** Stomp, instantly slam to the ground Hi hitbox
+3. **S|C:DDfFR** Slide (a la Belmont downtilt) Lo hitbox
 ##### Command Normals
-1. Forward, Down + HK = Slide
-2. ??? = Grapple 1
-3. Back, Forward + HK = Cartwheel Kick 
+1. **S|W:BK** Standing Sweep Lo hitbox
+2. **S|W:FJ+H** Standard Grapple Med hitbox 
+3. **S|W:BR**  Retreating cartwheel kick Hi hitbox
 ##### Normals
 1. Pop-up
 2. Backfist
 ##### General Notes
 1. Specials should be mostly utility based.
 2. Their Jab should be a good way to measure distance.
-3. Super should confirmable from normal of command normal.
+3. Super should confirmable from normal or command normal.
 
 ### Rush-Down
 ##### Supers
@@ -42,10 +43,10 @@
 2. Distant covering Target Combo.
 3. Low that forces opponent to jump or low block at range.
 ##### Command Normals
-1. Jump, Forward + (K + P) = Arial Grapple
-2. Down, Quarter-Circle Forward + HP = Lunging overhead
-3. Jump, Down + HK = Dive Kick
+1. **A:FJ+H** Aerial Grapple
+2. **S|W:FH** Anti-Air, distance closing people's elbow
+3. **S|W:FH+J** Standard Grapple
 ##### Normals
 ##### General Notes
 1. Should be able to cover distance quickly.
-2. Should have good arial options.
+2. Should have good aerial options.
