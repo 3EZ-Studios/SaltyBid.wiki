@@ -9,7 +9,7 @@
 ### Cost
 # List of Trinkets
 | Name | Description of Effect                                               | Shelf # |
-|---|---|:---:|---|
+|---|---|:---:|
 |Red Liquid| Increase Max Health                                                 | 0-3     |                  
 |Green Liquid| Increase Max Meter                                                  | 0-3     |                  
 |Blue Liquid| Increase Max Guard                                                  | 0-3     |                  
