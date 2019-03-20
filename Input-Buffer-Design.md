@@ -78,7 +78,7 @@ The next iteration should make the input framerate independent. Instead of addin
 As part of this iteration, the input buffer should be made thread safe. Either a thread safe collection or an explicit lock could be used for this purpose. An explicit lock or a new collection type may be necessary to get the desired behaviour (fixed length deque).
 
 ## Iteration 3
-Input sequences should be reworked to support fuzzy matching. The intention of this change is to allow some leniency in inputs. Another aspect of this change could include allowing input sequences to have limited timeframes associated with them (e.g. 7 for at most 100ms, 9 for at most 200ms, 6 for at most 200ms, Button1)
+Input sequences should be reworked to support fuzzy matching. The intention of this change is to allow some leniency in inputs. Another aspect of this change could include allowing input sequences to have limited timeframes associated with them (e.g. 8 for at most 100ms, 9 for at most 200ms, 6 for at most 200ms, Button1)
 
 ## Iteration 4 (tentative)
 At this point, further abstraction may be necessary to allow flexibility in our interactions with the input system. A new class could be added that maintains the current controller state (regardless of actual input device). This would allow the input buffer to continue using the polling architecture, even if input is actually being read through events. Taking this approach could also simplify switching input devices and remapping keys as `InputAction` could be used.
