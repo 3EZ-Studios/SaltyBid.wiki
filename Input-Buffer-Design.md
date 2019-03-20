@@ -13,7 +13,7 @@ As there are many requirements for this component, it should be developed iterat
 ## Iteration 1
 The first iteration of the input buffer should be fairly simple, and only implement the bare minimum required to be used by other parts of the game. For development purposes, a keyboard should be the default device. The purpose of this iteration is to establish a rough version of interface that other components will use. This will allow other development to continue independently from the input buffer.
 
-Here is some psuedocode outlining the general structure:
+Here is some incomplete code outlining the general structure:
 ```csharp
 public class InputBuffer : MonoBehaviour
 {
