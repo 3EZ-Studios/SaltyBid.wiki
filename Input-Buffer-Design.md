@@ -75,7 +75,7 @@ enum JoystickPosition
 ```
 
 ## Iteration 2
-_(Addresses requirement 1 and 2)_
+_(Addresses requirements 1 and 2)_
 
 The next iteration should make the input framerate independent. Instead of adding to the buffer in `Update()`, it should be updated periodically using some threading abstraction (possibly async/await?). To ensure that the input is independent of the framerate, the framerate of the game should be turned down while logging all inputs.
 
