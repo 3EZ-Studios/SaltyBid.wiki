@@ -77,7 +77,7 @@ enum JoystickPosition
 ## Iteration 2
 _(Addresses requirements 1 and 2)_
 
-The next iteration should make the input framerate independent. Instead of adding to the buffer in `Update()`, it should be updated periodically using some threading abstraction (possibly async/await?). To ensure that the input is independent of the framerate, the framerate of the game should be turned down while logging all inputs.
+The next iteration should make the input framerate independent. Instead of adding to the buffer in `Update()`, it should be updated periodically using some threading abstraction (possibly async/await?). To test that the input is independent of the framerate, the framerate of the game should be turned down while logging all inputs.
 
 As part of this iteration, the input buffer should be made thread safe. Either a thread safe collection or an explicit lock could be used for this purpose. An explicit lock or a new collection type may be necessary to get the desired behaviour (fixed length deque).
 
