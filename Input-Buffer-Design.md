@@ -1,0 +1,73 @@
+# Input Buffer
+When finished, the input buffer should have the following properties:
+1. Thread safe
+1. Framerate independent
+1. Support for multiple input devices
+1. Allow input device to be selected at runtime
+1. Allow controls to be remapped on the fly
+1. Support fuzzy matching of input sequences (8-*-6 matches 8-8-8-9-9-6, 8-8-5-6, etc.)
+1. Public interface uses a control scheme abstraction to hide details of key bindings
+
+As there are many requirements for this component, it should be developed iteratively. (Note that the iterations here do not necessarily need to be completed in order)
+
+## Iteration 1
+The first iteration of the input buffer should be fairly simple, and only implement the bare minimum required to be used by other parts of the game. For development purposes, a keyboard should be the default device. The purpose of this iteration is to establish a rough version of interface that other components will use. This will allow other development to continue independently from the input buffer.
+
+Here is some psuedocode outlining the general structure:
+```csharp
+public class InputBuffer : MonoBehaviour
+{
+    // Appropriate collection type TBD
+    private readonly Collection<InputState> buffer;
+    private Keyboard keyboard;
+
+    void Start()
+    {
+        keyboard = Keyboard.current;
+    }
+
+    void Update()
+    {
+        bool button1State = keyboard[Key.J].ReadValue() == 1;
+        JoystickPosition joystickPosition = JoystickPosition.TOP_LEFT;
+        buffer.push(new InputState(
+            button1State,
+            joystickPosition));
+    }
+
+    public bool Match(InputSequence sequence)
+    {
+        return false;
+    }
+
+    public bool Peek(InputSequence sequence)
+    {
+        return false;
+    }
+}
+
+public class InputSequence
+{
+    // Defines an arbitrary sequence of joystick positions and button presses
+    // Not necessarily terminated by a button press
+}
+
+class InputState
+{
+    private readonly bool button1State;
+    // Repeat for other buttons
+    private readonly JoystickPosition joystickPosition;
+
+    public InputState(bool button1State, JoystickPosition joystickPosition)
+    {
+        this.button1State = button1State;
+        this.joystickPosition = joystickPosition;
+    }
+}
+
+enum JoystickPosition
+{
+    TOP_LEFT
+    // Other positions
+}
+```
